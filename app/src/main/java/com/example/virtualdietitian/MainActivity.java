@@ -1,4 +1,4 @@
-package com.example.virtualdietitian.activities;
+package com.example.virtualdietitian;
 
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;

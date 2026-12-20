@@ -34,7 +34,7 @@
 
         <!-- Главный экран (для пользователя) -->
         <activity
-            android:name=".activities.MainActivity"
+            android:name=".MainActivity"
             android:exported="false" />
 
         <!-- Экран поиска продуктов -->

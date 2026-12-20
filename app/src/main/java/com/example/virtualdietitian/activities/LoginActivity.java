@@ -7,7 +7,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
-
+import com.example.virtualdietitian.MainActivity;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.virtualdietitian.R;
