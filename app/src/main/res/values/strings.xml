@@ -1,0 +1,33 @@
+<resources>
+
+    <string name="app_name">Виртуальный диетолог</string>
+
+
+    <string name="welcome_title">Виртуальный диетолог</string>
+    <string name="welcome_subtitle">Питайтесь правильно и следите за прогрессом</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_register">Зарегистрироваться</string>
+
+
+    <string name="hint_email">Электронная почта</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_password_confirm">Подтверждение пароля</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_surname">Фамилия</string>
+    <string name="title_login">Авторизация</string>
+    <string name="title_register">Регистрация</string>
+
+
+    <string name="search_hint">Введите название продукта (например, Банан)</string>
+    <string name="btn_search">Найти</string>
+    <string name="btn_add_to_diary">Добавить в дневник</string>
+    <string name="search_result_placeholder">Здесь появится результат поиска</string>
+    <string name="product_not_found">Продукт не найден</string>
+    <string name="enter_name">Введите название</string>
+    <string name="product_info">%1$s\n%2$.1f ккал / 100г</string>
+    <string name="weight_dialog_title">Вес продукта в граммах</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="added_success">Добавлено!</string>
+    <string name="error_input">Ошибка ввода</string>
+</resources>
